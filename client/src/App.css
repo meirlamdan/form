@@ -1,0 +1,79 @@
+#root {
+  max-width: 1280px;
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-start;
+  max-height: 100vh;
+}
+
+.form-container {
+  max-width: 600px;
+  padding: 40px 1rem;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-container .title {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+form .fields {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+form .buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.analytics {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.analytics .analytics-item {
+  padding: 1rem;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.analytics .analytics-item .title {
+  font-weight: bold;
+}
+
+.analytics .analytics-item .value {
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  color: #1976d2;
+}
+
+.analytics .analytics-item .gender-count {
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.analytics .analytics-item .gender-count span {
+  font-weight: bold;
+  color: #1976d2;
+}
+
+.table-container {
+  max-width: 650px;
+  padding: 1rem;
+}

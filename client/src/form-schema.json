@@ -1,0 +1,47 @@
+{
+  "title": "User Form",
+  "fields": [
+    {
+      "name": "name",
+      "label": "Name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "type": "email",
+      "required": true
+    },
+    {
+      "name": "password",
+      "label": "Password",
+      "type": "password",
+      "required": true
+    },
+    {
+      "name": "birthdate",
+      "label": "Birthdate",
+      "type": "date",
+      "required": true
+    },
+    {
+      "name": "country",
+      "label": "Country",
+      "type": "text",
+      "required": false
+    },
+    {
+      "name": "gender",
+      "label": "Gender",
+      "type": "select",
+      "required": true,
+      "options": [
+        "male",
+        "female",
+        "other"
+      ],
+      "defaultValue": "male"
+    }
+  ]
+}
